@@ -1,0 +1,29 @@
+{
+  "title": "Kakooma",
+  "description": "A timed Kakooma addition puzzle. Around a central cell sit several cells; in each one the learner finds the number that is the sum of two others. The answers feed into the central cell, which is the final puzzle. The shape (pentagon to octagon) is configurable.",
+  "majorVersion": 1,
+  "minorVersion": 0,
+  "patchVersion": 0,
+  "runnable": 1,
+  "author": "Stephan Robotta",
+  "license": "cc-by",
+  "licenseVersion": "4.0",
+  "machineName": "H5P.Kakooma",
+  "coreApi": {
+    "majorVersion": 1,
+    "minorVersion": 24
+  },
+  "embedTypes": [
+    "iframe"
+  ],
+  "preloadedCss": [
+    {
+      "path": "css/kakooma.css"
+    }
+  ],
+  "preloadedJs": [
+    {
+      "path": "js/kakooma.js"
+    }
+  ]
+}

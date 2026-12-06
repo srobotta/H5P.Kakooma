@@ -1,0 +1,66 @@
+{
+  "semantics": [
+    {
+      "label": "Anleitung",
+      "description": "Wird am Startbildschirm oberhalb des Start-Knopfes angezeigt.",
+      "default": "<p>Finde in jeder Zelle die Zahl, die die Summe von zwei anderen ist. Die Antworten füllen die mittlere Zelle &ndash; löse auch diese, so schnell du kannst!</p>"
+    },
+    {
+      "label": "Zellenform",
+      "description": "Wie viele Zahlen jede Zelle enthält. Mehr Ecken bedeutet ein schwierigeres Rätsel.",
+      "options": [
+        { "label": "Fünfeck (5 Zahlen)" },
+        { "label": "Sechseck (6 Zahlen)" },
+        { "label": "Siebeneck (7 Zahlen)" },
+        { "label": "Achteck (8 Zahlen)" }
+      ]
+    },
+    {
+      "label": "Lernende dürfen die Form wählen",
+      "description": "Zeigt am Startbildschirm eine Auswahl, mit der zwischen Fünf-, Sechs-, Sieben- und Achteck gewechselt werden kann."
+    },
+    {
+      "label": "Texte und Übersetzungen",
+      "fields": [
+        {
+          "label": "Start Knopf",
+          "default": "Start"
+        },
+        {
+          "label": "Knopf für neues Rätsel",
+          "default": "Neues Rätsel"
+        },
+        {
+          "label": "Beschriftung der Formauswahl",
+          "default": "Form:"
+        },
+        {
+          "label": "Formname: Fünfeck",
+          "default": "Fünfeck (5)"
+        },
+        {
+          "label": "Formname: Sechseck",
+          "default": "Sechseck (6)"
+        },
+        {
+          "label": "Formname: Siebeneck",
+          "default": "Siebeneck (7)"
+        },
+        {
+          "label": "Formname: Achteck",
+          "default": "Achteck (8)"
+        },
+        {
+          "label": "Beschriftung der Uhr",
+          "description": "Verwende :time als Platzhalter für die vergangene Zeit.",
+          "default": "Zeit: :time"
+        },
+        {
+          "label": "Text bei Lösung",
+          "description": "Verwende :time als Platzhalter für die Endzeit.",
+          "default": "Gelöst in :time!"
+        }
+      ]
+    }
+  ]
+}

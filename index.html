@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kakooma</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+    />
+    <link rel="stylesheet" href="H5P.Kakooma/css/kakooma.css" />
+    <style>
+      body {
+        margin: 20px;
+      }
+      h1 {
+        font-family: 'JetBrains Mono', monospace;
+      }
+      .controls {
+        display: flex;
+        gap: 1rem;
+      }
+      #c {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Kakooma</h1>
+    <div class="controls">
+      <label for="shape">Shape:</label>
+      <select id="shape">
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+      </select>
+      <label for="showShapeSelector">Show Shape Selector:</label>
+      <input type="checkbox" id="showShapeSelector" checked />
+      <button id="update">Run</button>
+    </div>
+    <div id="c"></div>
+    <script>
+      window.H5P = {};
+      function isPlain(o){return o && typeof o==='object' && !Array.isArray(o);}
+      function deepExtend(target){
+        for(let i=1;i<arguments.length;i++){const src=arguments[i];if(!src)continue;
+          for(const k in src){if(isPlain(src[k])){if(!isPlain(target[k]))target[k]={};deepExtend(target[k],src[k]);}else target[k]=src[k];}}
+        return target;
+      }
+      function jq(sel){const node=typeof sel==='string'?document.querySelector(sel):sel;return {get:function(){return node;}};}
+      jq.extend=function(deep){const args=[].slice.call(arguments);if(deep===true){return deepExtend.apply(null,args.slice(1));}return Object.assign.apply(null,args);};
+      H5P.jQuery=jq;
+      H5P.EventDispatcher=function(){};
+      H5P.EventDispatcher.prototype.trigger=function(){};
+    </script>
+    <script src="./H5P.Kakooma/js/kakooma.js"></script>
+    <script>
+      document.getElementById('update').addEventListener('click', function() {
+        const shape = document.getElementById('shape').value;
+        const showShapeSelector = document.getElementById('showShapeSelector').checked;
+        window.__inst = new H5P.Kakooma({ shape: shape, showShapeSelector: showShapeSelector }, 1);
+        window.__inst.attach(H5P.jQuery('#c'));
+      });
+    </script>
+  </body>
+</html>

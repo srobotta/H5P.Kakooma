@@ -1,0 +1,97 @@
+[
+  {
+    "name": "intro",
+    "type": "text",
+    "widget": "html",
+    "label": "Introduction",
+    "description": "Shown on the start screen above the Start button.",
+    "optional": true,
+    "default": "<p>Find the number that is the sum of two others in every cell. The answers fill the centre cell &ndash; solve that too, as fast as you can!</p>",
+    "enterMode": "p",
+    "tags": ["strong", "em", "br", "p"]
+  },
+  {
+    "name": "shape",
+    "type": "select",
+    "label": "Cell shape",
+    "description": "How many numbers each cell holds. More sides means a harder puzzle.",
+    "options": [
+      { "value": "5", "label": "Pentagon (5 numbers)" },
+      { "value": "6", "label": "Hexagon (6 numbers)" },
+      { "value": "7", "label": "Heptagon (7 numbers)" },
+      { "value": "8", "label": "Octagon (8 numbers)" }
+    ],
+    "default": "5"
+  },
+  {
+    "name": "showShapeSelector",
+    "type": "boolean",
+    "label": "Let the learner choose the shape",
+    "description": "Show a shape selector on the start screen so the learner can switch between pentagon, hexagon, heptagon and octagon.",
+    "default": true
+  },
+  {
+    "name": "l10n",
+    "type": "group",
+    "label": "Texts and translations",
+    "common": true,
+    "fields": [
+      {
+        "name": "startButton",
+        "type": "text",
+        "label": "Start button",
+        "default": "Start"
+      },
+      {
+        "name": "newPuzzleButton",
+        "type": "text",
+        "label": "New puzzle button",
+        "default": "New puzzle"
+      },
+      {
+        "name": "shapeLabel",
+        "type": "text",
+        "label": "Shape selector label",
+        "default": "Shape:"
+      },
+      {
+        "name": "shapePentagon",
+        "type": "text",
+        "label": "Shape name: pentagon",
+        "default": "Pentagon (5)"
+      },
+      {
+        "name": "shapeHexagon",
+        "type": "text",
+        "label": "Shape name: hexagon",
+        "default": "Hexagon (6)"
+      },
+      {
+        "name": "shapeHeptagon",
+        "type": "text",
+        "label": "Shape name: heptagon",
+        "default": "Heptagon (7)"
+      },
+      {
+        "name": "shapeOctagon",
+        "type": "text",
+        "label": "Shape name: octagon",
+        "default": "Octagon (8)"
+      },
+      {
+        "name": "timeLabel",
+        "type": "text",
+        "label": "Timer label",
+        "description": "Use :time as a placeholder for the elapsed time.",
+        "default": "Time: :time"
+      },
+      {
+        "name": "solvedText",
+        "type": "text",
+        "label": "Solved message",
+        "description": "Use :time as a placeholder for the final time.",
+        "default": "Solved in :time!"
+      }
+    ]
+  }
+]
