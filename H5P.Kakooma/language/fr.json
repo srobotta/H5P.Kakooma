@@ -1,0 +1,66 @@
+{
+  "semantics": [
+    {
+      "label": "Instructions",
+      "description": "S'affiche sur l'écran d'accueil, au-dessus du bouton de démarrage.",
+      "default": "<p>Dans chaque forme, trouve <strong>le plus vite possible</strong> le nombre qui est le résultat de l'addition de deux autres nombres en cliquant sur eux trois dans l'ordre de l'opération. Les réponses rempliront la forme centrale qu'il faudra résoudre aussi.</p>"
+    },
+    {
+      "label": "Forme",
+      "description": "Le nombre de chiffres contenus dans chaque case. Plus il y a de sommets, plus le casse-tête est difficile.",
+      "options": [
+        { "label": "Pentagone (5)" },
+        { "label": "Hexagone (6)" },
+        { "label": "Heptagone (7)" },
+        { "label": "Octogone (8)" }
+      ]
+    },
+    {
+      "label": "Les apprenants peuvent choisir la forme",
+      "description": "Affiche, sur l'écran d'accueil, une sélection permettant de passer d'une forme à une autre: pentagone, hexagone, heptagone ou octogone."
+    },
+    {
+      "label": "Textes et traductions",
+      "fields": [
+        {
+          "label": "Bouton de démarrage",
+          "default": "Départ"
+        },
+        {
+          "label": "Bouton pour une nouvelle énigme",
+          "default": "Nouveau kakooma"
+        },
+        {
+          "label": "Étiquetage de la sélection de formes",
+          "default": "Forme:"
+        },
+        {
+          "label": "Nom de forme: Pentagone",
+          "default": "Pentagone (5)"
+        },
+        {
+          "label": "Nom de forme: Hexagone",
+          "default": "Hexagone (6)"
+        },
+        {
+          "label": "Nom de forme: Heptagone",
+          "default": "Heptagone (7)"
+        },
+        {
+          "label": "Nom de forme: Octogone",
+          "default": "Octogone (8)"
+        },
+        {
+          "label": "Inscription sur la montre",
+          "description": "Utilisez :time comme espace réservé pour le temps écoulé.",
+          "default": "Temps: :time"
+        },
+        {
+          "label": "Texte accompagnant la solution",
+          "description": "Utilisez :time comme espace réservé pour l'heure de fin.",
+          "default": "Résulu en :time!"
+        }
+      ]
+    }
+  ]
+}
